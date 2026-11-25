@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIRÉ | Premium Fashion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">NOIRÉ<span>.</span></h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+            <a href="#collection" class="nav-btn">Shop Now</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">NEW SEASON / 2026</p>
+
+            <h1>STYLE THAT<br>
+                SPEAKS <span>YOU.</span>
+            </h1>
+
+            <p class="hero-text">
+                Discover premium fashion designed for
+                confidence, comfort and timeless elegance.
+            </p>
+
+            <a href="#collection" class="main-btn">
+                Explore Collection →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1000"
+                 alt="Fashion model">
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div>
+            <h2>01</h2>
+            <p>PREMIUM QUALITY</p>
+        </div>
+        <div>
+            <h2>02</h2>
+            <p>MODERN STYLE</p>
+        </div>
+        <div>
+            <h2>03</h2>
+            <p>TIMELESS FASHION</p>
+        </div>
+    </section>
+
+    <!-- Collection -->
+    <section class="collection" id="collection">
+        <div class="section-heading">
+            <p>OUR COLLECTION</p>
+            <h2>Latest Arrivals</h2>
+            <span>Discover your new favourite look.</span>
+        </div>
+
+        <div class="products">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600"
+                     alt="Black shirt">
+                <div class="product-info">
+                    <h3>Classic Black Tee</h3>
+                    <p>Rs. 2,499</p>
+                    <button class="buy-btn" data-product="Classic Black Tee">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600"
+                     alt="Jacket">
+                <div class="product-info">
+                    <h3>Premium Jacket</h3>
+                    <p>Rs. 5,999</p>
+                    <button class="buy-btn" data-product="Premium Jacket">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=600"
+                     alt="Fashion outfit">
+                <div class="product-info">
+                    <h3>Urban Streetwear</h3>
+                    <p>Rs. 3,499</p>
+                    <button class="buy-btn" data-product="Urban Streetwear">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900"
+                 alt="Fashion collection">
+        </div>
+
+        <div class="about-content">
+            <p>OUR STORY</p>
+            <h2>Fashion Is More Than Just Clothing.</h2>
+
+            <span>
+                At NOIRÉ, we believe style is a way of expressing
+                yourself. Our collections combine quality,
+                creativity and modern fashion to make every
+                moment stylish.
+            </span>
+
+            <a href="#contact" class="main-btn">Discover More →</a>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="contact">
+        <p>STAY IN STYLE</p>
+        <h2>Get Our Latest Updates</h2>
+        <p>Subscribe for new collections and fashion updates.</p>
+
+        <form id="subscribeForm">
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>NOIRÉ<span>.</span></h2>
+        <p>Designed for those who define their own style.</p>
+        <p>© 2026 NOIRÉ. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
